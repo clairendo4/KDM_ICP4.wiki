@@ -10,3 +10,8 @@ b) Here , we are showing two columns(contract, and totalcharges) where we are on
 c)Groupby: telling spark to group my data by customer ID and internetservice and i am getting the maximum charge for each internetservice and customer that pays for it. We notice here that we are using both an action and transformation; Groupby and max.
 ![picture3](https://github.com/clairendo4/KDM_ICP5/blob/main/groupby.png)
 d) Join; With this task, i am using the join function to join my new dataframe which showed us the maximum totalcharges for each internetservice and customerID with the original dataframe. I used alias function here to give a name to the maximum totalcharges column instead of max(totalcharges), we just have totalcharges
+![picture4](https://github.com/clairendo4/KDM_ICP5/blob/main/Join.png)
+Sort
+c) For this next query, we are going to use a sort to we can display the results in ascending order payment method
+
+f) Now we are tryin gto filter the totalcharges column and only show records whose totalcharge is above $1500 by using the > sign and we will be sorting this in ascending order
