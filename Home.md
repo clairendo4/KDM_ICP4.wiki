@@ -16,3 +16,7 @@ c) For this next query, we are going to use a sort to we can display the results
 ![picture5](https://github.com/clairendo4/KDM_ICP5/blob/main/sort.png)
 
 f) Now we are tryin gto filter the totalcharges column and only show records whose totalcharge is above $1500 by using the > sign and we will be sorting this in ascending order
+![pic5](https://github.com/clairendo4/KDM_ICP5/blob/main/greater%20than%20500.png)
+g) orderby: The orderby function is similar to sortby, orderby is telling the function to sort the column monthlycharges in a descending order. This can be helpful if we want to know the top highest amounts on the monthly charges column for our dataset
+
+f) Sortwithpartition was used for this part to sort two columns at the same time. For this case, we displaying our dataset while sorting it with respect to the multiplelines and dependents column in an descending order. This will show us first the records that say yes for this two columns
