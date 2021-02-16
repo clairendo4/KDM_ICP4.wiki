@@ -26,17 +26,23 @@ f) Now we are tryin to filter the totalcharges column and only show records whos
 **g) Map and Flatmap**
 The map function iterates over every line in RDD and split into new RDD. Using map() transformation we take in any function, and that function is applied to every element of RDD see below
 flatMap() transformation flattens the RDD after applying the function and returns a new RDD. On the below example, first, it splits each record by space in an RDD and finally flattens it. Resulting RDD consists of a single word on each record.
+![pic8](https://github.com/clairendo4/KDM_ICP4/blob/main/map.png)
+Flatmap
+![picture5](https://github.com/clairendo4/KDM_ICP4/blob/main/flatmap.png)
 
 
 **2. Actions**
 **a) First:** This Action will show us the top row of all columns in the dataset
 
-b) Collect: This Action shows the elements of our column PaymentMethod as an array to the drivernode. From the code, i showed an example of how the show() command returns the result so we can see the difference; Collect() returns the results in a row format
-c) Count: This action will help us count the total number of records in the paymentmethod column. we can also do this for the entire df. The second count query is counting the number of Null rows in the partner column
-d)Take: With this action, we selected the internetservice column and returned the first 20 elements in a row format
-e) Min: using an aggregate function min, i will display the minimum monthly charge on the df
-f) Max: Let us show the maximum monthly charge and maximum totalcharge
-g) Sum: Displaying the sum of monthly charges on each contract
+b) Collect: This Action shows the elements of our column PaymentMethod as an array to the driver node. From the code, i showed an example of how the show() command returns the result so we can see the difference; Collect() returns the results in a row format
+![pic8](https://github.com/clairendo4/KDM_ICP4/blob/main/collect.png)
+c) Count: This action will help us count the total number of records in the payment method column. we can also do this for the entire rdd. The second count query is counting the number of Null rows in the partner column
+![count](https://github.com/clairendo4/KDM_ICP4/blob/main/count.png)
+d)Take: With this action, we selected the internet service column and returned the first 20 elements in a row format
+![take](https://github.com/clairendo4/KDM_ICP4/blob/main/take.png)
+e) Min: using an aggregate function min, i will display the minimum monthly charge on the RDD
+f) Sum: Displaying the sum of monthly charges on each contract
 
-
-
+![MINANDSUM](https://github.com/clairendo4/KDM_ICP4/blob/main/min%20and%20sum.png)
+g) Max: Let us show the maximum monthly charge and maximum total charge
+![max](https://github.com/clairendo4/KDM_ICP4/blob/main/Max.png)
