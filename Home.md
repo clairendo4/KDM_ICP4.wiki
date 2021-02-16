@@ -55,3 +55,5 @@ This was a pretty straight forward ICP, i only faced difficulty at the level of 
 
 LINK TO VIDEO
 https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d4216410-773e-42fb-bf7e-acd10030a302
+SCREENSHOT OF GITHUB REPOSITORY
+![github](https://github.com/clairendo4/KDM_ICP4/blob/main/GITHUB.png)
