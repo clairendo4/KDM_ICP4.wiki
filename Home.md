@@ -13,5 +13,6 @@ d) Join; With this task, i am using the join function to join my new dataframe w
 ![picture4](https://github.com/clairendo4/KDM_ICP5/blob/main/Join.png)
 Sort
 c) For this next query, we are going to use a sort to we can display the results in ascending order payment method
+![picture5](https://github.com/clairendo4/KDM_ICP5/blob/main/sort.png)
 
 f) Now we are tryin gto filter the totalcharges column and only show records whose totalcharge is above $1500 by using the > sign and we will be sorting this in ascending order
