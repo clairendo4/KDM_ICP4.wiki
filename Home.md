@@ -22,3 +22,15 @@ g) orderby: The orderby function is similar to sortby, orderby is telling the fu
 
 f) Sortwithpartition was used for this part to sort two columns at the same time. For this case, we displaying our dataset while sorting it with respect to the multiplelines and dependents column in an descending order. This will show us first the records that say yes for this two columns
 ![pic7](https://github.com/clairendo4/KDM_ICP5/blob/main/sortwith%20partition.png)
+Actions
+a) First: This Action will show us the top row of all columns in the dataset
+
+b) Collect: This Action shows the elements of our column PaymentMethod as an array to the drivernode. From the code, i showed an example of how the show() command returns the result so we can see the difference; Collect() returns the results in a row format
+c) Count: This action will help us count the total number of records in the paymentmethod column. we can also do this for the entire df. The second count query is counting the number of Null rows in the partner column
+d)Take:
+e) Min: using an aggregate function min, i will display the minimum monthly charge on the df
+f) Max:Let us show the maximum monthly charge and maximum totalcharge
+g) Sum: Displaying the sum of monthly charges on each contract
+
+
+
