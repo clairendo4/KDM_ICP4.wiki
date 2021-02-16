@@ -21,3 +21,4 @@ g) orderby: The orderby function is similar to sortby, orderby is telling the fu
 ![pic6](https://github.com/clairendo4/KDM_ICP5/blob/main/orderby.png)
 
 f) Sortwithpartition was used for this part to sort two columns at the same time. For this case, we displaying our dataset while sorting it with respect to the multiplelines and dependents column in an descending order. This will show us first the records that say yes for this two columns
+![pic7](https://github.com/clairendo4/KDM_ICP5/blob/main/sortwith%20partition.png)
