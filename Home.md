@@ -54,3 +54,4 @@ This was an interesting ICP as i learned about pyspark and how fast it can be co
 This was a pretty straight forward ICP, i only faced difficulty at the level of map and flatmap functions as my dataset was mostly numeric so i couldn't really show how these two functions work but i succeeded to make use of the internetservice column which had enough words for my function to split and flatten.
 
 LINK TO VIDEO
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d4216410-773e-42fb-bf7e-acd10030a302
