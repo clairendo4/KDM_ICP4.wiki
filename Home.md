@@ -1,6 +1,8 @@
  **Spark Transformations and Actions**
 **Introduction:**
 In this ICP, we will perform some basic Transformations and Actions on a dataset provided. Transformations are functions that produce a new RDD from the existing RDD and they are lazy and they get executed when we apply an action.Actions rely on the output of transformations for their input
+
+
 **1. Transformations**
 **a) Filter**: In this First action, we are using the filter function to show only the records for those who pay with electronic check and have one year contract
 
@@ -46,3 +48,9 @@ f) Sum: Displaying the sum of monthly charges on each contract
 ![MINANDSUM](https://github.com/clairendo4/KDM_ICP4/blob/main/min%20and%20sum.png)
 g) Max: Let us show the maximum monthly charge and maximum total charge
 ![max](https://github.com/clairendo4/KDM_ICP4/blob/main/Max.png)
+**- WHAT I LEARNED IN THIS ICP**
+This was an interesting ICP as i learned about pyspark and how fast it can be compared to other libraries. I learned more on Transformations and Actions, transformations are lazy so they rely on actions to produce output. I learned how the actions show,collect and take display their results and i also learned that the take() action is mostly used on large datasets and consumes memory.
+**-CHALLENGES FACED**
+This was a pretty straight forward ICP, i only faced difficulty at the level of map and flatmap functions as my dataset was mostly numeric so i couldn't really show how these two functions work but i succeeded to make use of the internetservice column which had enough words for my function to split and flatten.
+
+LINK TO VIDEO
